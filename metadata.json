@@ -1,0 +1,5 @@
+{
+  "name": "Comilaum - Braga",
+  "description": "Hambúrgueres autorais, francesinhas e comfort food premium em Braga. Onde a indulgência urbana encontra a alma da cidade.",
+  "requestFramePermissions": ["geolocation"]
+}

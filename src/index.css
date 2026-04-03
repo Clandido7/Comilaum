@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+
+  --color-charcoal: #0a0a0a;
+  --color-cheddar: #e8c547;
+  --color-sauce: #8b1e10;
+  --color-velvet: #2d0a07;
+  --color-toast: #d4a373;
+  --color-cream: #f4f1de;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-charcoal text-cream font-sans antialiased overflow-x-hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-normal;
+  }
+
+  a,
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+.spotlight {
+  background: radial-gradient(circle at center, rgba(232, 197, 71, 0.2) 0%, transparent 70%);
+}
+
+.mega-shadow {
+  filter: drop-shadow(0 40px 60px rgba(0, 0, 0, 0.95));
+}
+
+.text-editorial {
+  @apply font-display font-bold tracking-normal uppercase;
+}
+
+.sticker {
+  @apply bg-charcoal/80 backdrop-blur-md text-cheddar font-sans px-5 py-2 text-xs tracking-wide border border-cheddar/20 z-30 uppercase font-bold;
+}
+
+.badge-pop {
+  @apply bg-sauce text-cream font-sans px-6 py-3 text-sm tracking-wide z-30 shadow-2xl font-bold uppercase;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
